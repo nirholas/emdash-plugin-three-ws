@@ -1,0 +1,39 @@
+{
+	"$schema": "./node_modules/@emdash-cms/plugin-cli/schemas/emdash-plugin.schema.json",
+
+	"slug": "three-ws",
+	// Replace with your Atmosphere (Bluesky) DID before publishing:
+	// `npx emdash-plugin login <handle>` then `npx emdash-plugin whoami`.
+	"publisher": "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa",
+
+	"name": "three.ws 3D Embeds",
+	"description": "Embed 3D AI agents, GLB models and live Solana tokens in 3D from three.ws in any post.",
+	"keywords": ["3d", "ai-agents", "embed", "glb", "solana"],
+	"license": "Apache-2.0",
+	"author": { "name": "three.ws", "url": "https://three.ws" },
+	"security": { "email": "security@three.ws", "url": "https://three.ws/.well-known/security.txt" },
+	"repo": "https://github.com/nirholas/emdash-plugin-three-ws",
+
+	"sections": {
+		"description": { "file": "./docs/description.md" },
+		"installation": { "file": "./docs/installation.md" },
+		"faq": { "file": "./docs/faq.md" }
+	},
+
+	// Trust contract. network:request is used only to read public agent
+	// records from https://three.ws/api/agents/<id> and to show agent
+	// thumbnails on the admin page.
+	"capabilities": ["network:request"],
+	"allowedHosts": ["three.ws"],
+	"storage": {},
+
+	"admin": {
+		"pages": [{ "path": "/embeds", "label": "three.ws 3D", "icon": "cube" }]
+	},
+
+	"release": {
+		"artifacts": {
+			"icon": { "file": "./assets/icon.png" }
+		}
+	}
+}

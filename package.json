@@ -32,7 +32,7 @@
 	},
 	"devDependencies": {
 		"@emdash-cms/plugin-cli": "0.13.9",
-		"@emdash-cms/plugin-test": "^0.2.6",
+		"@emdash-cms/plugin-test": "^0.2.16",
 		"emdash": "^1.0.0",
 		"typescript": "^7.0.2",
 		"vitest": "^4.1.12",
